@@ -1,306 +1,181 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="" />
-    <meta name="author" content="" />
-    <title>Algas del norte Spa.</title>
-    <!-- Favicon-->
-    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-    <!-- Font Awesome icons (free version)-->
-    <script src="https://kit.fontawesome.com/53401b19ba.js" crossorigin="anonymous"></script>
-    <!-- Google fonts-->
-    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
-    <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
-    <!-- Core theme CSS (includes Bootstrap)-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.0.4/tailwind.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css">
-
-    <link href="css/flickity.css" rel="stylesheet" />
-    <link href="css/styles.css" rel="stylesheet" />
-    <link href="css/carousel.css" rel="stylesheet" />
-    <link href="css/form.css" rel="stylesheet" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Adquisición, procesamiento y comercialización de algas marinas en la región de Coquimbo, Chile.">
+    <title>Algas del Norte SpA</title>
+    <link rel="icon" href="assets/favicon.ico">
+    <link rel="stylesheet" href="css/styles.css">
+    <script defer src="js/english.js"></script>
+    <script defer src="js/scripts.js"></script>
 </head>
 
 <body id="page-top">
-    <!-- Navigation-->
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
-        <div class="container">
-            <a class="navbar-brand " href="#page-top"><img src="assets/img/logo-algas-transparent.svg" alt="..." /></a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
-                aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-                Menu
-                <i class="fas fa-bars ms-1"></i>
-            </button>
-            <div class="collapse navbar-collapse " id="navbarResponsive">
-                <ul class="navbar-nav text-uppercase ms-auto py-4 py-lg-0">
-                    <li class="nav-item"><a class="nav-link" href="#services" translate-key="SERVICES">Servicios</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#products" translate-key="PRODUCTS">Productos</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#team" translate-key="TEAM">Equipo</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#gallery" translate-key="GALLERY">Galería</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about" translate-key="ABOUT">Acerca</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact" translate-key="CONTACT">Contacto</a></li>
-                    <li class="nav-item"><div class="nav-link">
-                        <a href="javascript:void(0);" id="es-button">ES</a> 
-                        / <a href="javascript:void(0);" id="en-button">EN</a> 
-                        <!-- / <a href="javascript:void(0);" id="cn-button">中文</a> 
-                        / <a href="javascript:void(0);" id="jp-button">日本語</a></div> -->
-                    </li>
+    <nav id="mainNav">
+        <div class="container nav-inner">
+            <a class="brand" href="#page-top"><img src="assets/img/logo-algas-transparent.svg" alt="" width="44" height="44"><span>Algas del Norte</span></a>
+            <button class="navbar-toggler" type="button" aria-controls="navbarResponsive" aria-expanded="false" data-i18n="MENU">Menú</button>
+            <div class="navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav">
+                    <li><a class="nav-link" href="#products" data-i18n="PRODUCTS">Productos</a></li>
+                    <li><a class="nav-link" href="#services" data-i18n="SERVICES">Servicios</a></li>
+                    <li><a class="nav-link" href="#gallery" data-i18n="GALLERY">Galería</a></li>
+                    <li><a class="nav-link" href="#about" data-i18n="ABOUT">Nosotros</a></li>
+                    <li><a class="nav-link" href="#team" data-i18n="TEAM">Equipo</a></li>
                 </ul>
+                <div class="languages">
+                    <button type="button" lang="es" aria-label="Español" aria-pressed="true" data-language="es">ES</button>
+                    <span aria-hidden="true">/</span>
+                    <button type="button" lang="en" aria-label="English" aria-pressed="false" data-language="en">EN</button>
+                </div>
             </div>
         </div>
     </nav>
-    <!-- Masthead-->
-    <header class="masthead">
-        <div class="container">
-
-            <a class="navbar-brand-start" href="#page-top"><img class="responsive-img"
-                    src="assets/img/logo-algas-transparent.svg" alt="..." /></a>
-
-            <div class="masthead-heading text-uppercase" translate-key="TITLE">Algas del Norte Spa.</div>
-            <!--<div class="masthead-subheading">Bienvenidos a Algas del Norte</div>-->
-            <a class="btn btn-primary btn-xl text-uppercase" href="#services" translate-key="ABOUT_US">Acerca de nosotros</a>
-        </div>
-    </header>
-    <!-- Services-->
-    <section class="page-section" id="services">
-        <div class="container">
-            <div class="text-center">
-                <!-- contrast to titles -> contrast -->
-                <h2 class="section-heading text-uppercase-contrast" translate-key="SERVICES">Servicios</h2>
-                <h3 class="section-subheading text-muted"></h3>
-            </div>
-            <div class="row text-center">
-                <div class="col-md-3">
-                    <span class="fa-stack fa-4x">
-                        <i class="fas fa-circle fa-stack-2x text-primary-2"></i>
-                        <i class="fas fa-building fa-stack-1x fa-inverse"></i>
-                    </span>
-                    <h4 class="my-3" translate-key="COMPANY">Compañía</h4>
-                    <p class="text-muted-2" translate-key="COMPANY_DESC">Algas del Norte tiene su sede en la región de Coquimbo, en el norte de Chile. Somos una empresa especializada en la adquisición, procesamiento y comercialización de diversos tipos de algas marinas, tanto pardas como rojas.</p>
-                </div>
-                <div class="col-md-3">
-                    <span class="fa-stack fa-4x">
-                        <i class="fas fa-circle fa-stack-2x text-primary-2"></i>
-                        <i class="fas fa-users fa-stack-1x fa-inverse"></i>
-                    </span>
-                    <h4 class="my-3" translate-key="EXPERIENCE">Experiencia</h4>
-                    <p class="text-muted-2" translate-key="EXPERIENCE_DESC">La experiencia acumulada a lo largo de muchos años en la industria nos convierte en expertos al momento de elegir la materia prima con las mejores características y procedencia, permitiéndonos así proporcionar a nuestros clientes productos de calidad insuperable</p>
-                </div>
-                <div class="col-md-3">
-                    <span class="fa-stack fa-4x">
-                        <i class="fas fa-circle fa-stack-2x text-primary-2"></i>
-                        <i class="fa fa-handshake-o fa-stack-1x fa-inverse"></i>
-                    </span>
-                    <h4 class="my-3" translate-key="COMMITMENT">Compromiso</h4>
-                    <p class="text-muted-2" translate-key="COMMITMENT_DESC">Nuestro compromiso se fundamenta en garantizar un riguroso control de calidad de las materias primas, así como en proveer de manera constante y garantizada nuestros productos a nuestros clientes</p>
-                </div>
-                <div class="col-md-3">
-                    <span class="fa-stack fa-4x">
-                        <i class="fas fa-circle fa-stack-2x text-primary-2"></i>
-                        <i class="fa fa-leaf fa-stack-1x fa-inverse"></i>
-                    </span>
-                    <h4 class="my-3" translate-key="RESPONSABILITY">Responsabilidad</h4>
-                    <p class="text-muted-2" translate-key="RESPONSABILITY_DESC" >Algas del Norte es una empresa comprometida con la sostenibilidad ambiental, cumpliendo rigurosamente con las normativas nacionales vigentes. Esto nos llena de satisfacción por nuestra responsabilidad hacia los ecosistemas marinos.</p>
+    <main>
+        <header class="hero">
+            <div class="hero-copy">
+                <p class="place"><span aria-hidden="true" class="location-dot"></span>Coquimbo, Chile</p>
+                <h1><span data-i18n="HERO_TITLE">Algas marinas</span> <em data-i18n="HERO_ORIGIN">de Chile.</em></h1>
+                <p class="hero-intro" data-i18n="HERO_INTRO">Desde La Serena, seleccionamos y procesamos algas pardas y rojas de la costa chilena.</p>
+                <div class="hero-actions">
+                    <a class="button" href="#products"><span data-i18n="VIEW_CATALOG">Explorar catálogo</span><span aria-hidden="true">→</span></a>
+                    <a class="text-link" href="#about" data-i18n="OUR_STORY">Nuestra historia</a>
                 </div>
             </div>
-        </div>
-    </section>
-    <!-- Portfolio Grid-->
-    <div id="products"></div>
-    <section class="page-section bg-light" id="portfolio">
+            <figure class="hero-photo">
+                <img src="media/portada.jpg" width="1680" height="1260" fetchpriority="high" alt="" aria-describedby="hero-caption">
+                <figcaption id="hero-caption"><span class="photo-rule" aria-hidden="true"></span><span data-i18n="HERO_PHOTO">Bosque de huiros</span></figcaption>
+            </figure>
+        </header>
+
+        <div class="facts"><dl class="container">
+            <div><dt data-i18n="YEARS_LABEL">Años de experiencia</dt><dd>30+</dd></div>
+            <div><dt data-i18n="SPECIES_LABEL">Algas en el catálogo</dt><dd>8</dd></div>
+            <div><dt data-i18n="PLANT_LABEL">Planta de procesamiento</dt><dd>La Serena</dd></div>
+        </dl></div>
+
+        <section id="products" class="container">
+            <div class="section-head"><h2 data-i18n="CATALOG">Catálogo de algas</h2></div>
+            <div class="species-grid">
+                <figure class="species">
+                    <img loading="lazy" decoding="async" src="media/alga01.jpg" alt="">
+                    <figcaption><h3>Huiro negro</h3><i>Lessonia nigrescens</i></figcaption>
+                </figure>
+                <figure class="species">
+                    <img loading="lazy" decoding="async" src="media/alga02.jpg" alt="">
+                    <figcaption><h3>Huiro palo</h3><i>Lessonia trabeculata</i></figcaption>
+                </figure>
+                <figure class="species">
+                    <img loading="lazy" decoding="async" src="media/alga03.jpg" alt="">
+                    <figcaption><h3>Macro</h3><i>Macrocystis piryfera</i></figcaption>
+                </figure>
+                <figure class="species">
+                    <img loading="lazy" decoding="async" src="media/alga04.jpg" alt="">
+                    <figcaption><h3>Cochayuyo</h3><i>Durvillaea antárctica</i></figcaption>
+                </figure>
+                <figure class="species">
+                    <img loading="lazy" decoding="async" src="media/alga05.jpg" alt="">
+                    <figcaption><h3>Pelillo</h3><i>Gracilaria chilensis</i></figcaption>
+                </figure>
+                <figure class="species">
+                    <img loading="lazy" decoding="async" src="media/alga06.jpg" alt="">
+                    <figcaption><h3>Chasca</h3><i>Gelidium spp</i></figcaption>
+                </figure>
+                <figure class="species">
+                    <img loading="lazy" decoding="async" src="media/alga07.jpg" alt="">
+                    <figcaption><h3>Chicorea de mar</h3><i>Chondracanthus chamissoi</i></figcaption>
+                </figure>
+                <figure class="species">
+                    <img loading="lazy" decoding="async" src="media/alga08.jpg" alt="">
+                    <figcaption><h3>Chondrus</h3><i>Chondrus crispus</i></figcaption>
+                </figure>
+            </div>
+        </section>
+        <section id="services">
         <div class="container">
-            <div class="text-center">
-                <h2 class="section-heading text-uppercase-contrast" translate-key="OUR_PRODUCTS">Nuestros productos</h2>
-                <h3 class="section-subheading text-muted"></h3>
+            <div>
+
+                <h2 data-i18n="SERVICES">Servicios</h2>
             </div>
             <div class="row">
-                <div class="col-lg-3 col-sm-6 mb-4">
-                    <!-- Portfolio item 1-->
-                    <div class="portfolio-item">
-                        <a>
-                            <img class="img-fluid" src="img/galeria/Algas/alga01.jpg" alt="..." />
-                        </a>
-                        <div class="portfolio-caption">
-                            <div class="portfolio-caption-heading">Huiro negro</div>
-                            <div class="portfolio-caption-subheading text-muted">Lessonia nigrescens</div>
-                        </div>
-                    </div>
+                <div>
+
+                    <h3 data-i18n="COMPANY">Compañía</h3>
+                    <p data-i18n="COMPANY_DESC">Algas del Norte tiene su sede en la región de Coquimbo, en el norte de Chile. Somos una empresa especializada en la adquisición, procesamiento y comercialización de diversos tipos de algas marinas, tanto pardas como rojas.</p>
                 </div>
-                <div class="col-lg-3 col-sm-6 mb-4">
-                    <!-- Portfolio item 2-->
-                    <div class="portfolio-item">
-                        <a>
-                            <img class="img-fluid" src="img/galeria/Algas/alga02.jpeg" alt="..." />
-                        </a>
-                        <div class="portfolio-caption">
-                            <div class="portfolio-caption-heading">Huiro palo</div>
-                            <div class="portfolio-caption-subheading text-muted">Lessonia trabeculata</div>
-                        </div>
-                    </div>
+                <div>
+
+                    <h3 data-i18n="EXPERIENCE">Experiencia</h3>
+                    <p data-i18n="EXPERIENCE_DESC">La experiencia acumulada a lo largo de muchos años en la industria nos convierte en expertos al momento de elegir la materia prima con las mejores características y procedencia, permitiéndonos así proporcionar a nuestros clientes productos de calidad insuperable</p>
                 </div>
-                <div class="col-lg-3 col-sm-6 mb-4">
-                    <!-- Portfolio item 3-->
-                    <div class="portfolio-item">
-                        <a>
-                            <img class="img-fluid" src="img/galeria/Algas/alga03.jpeg" alt="..." />
-                        </a>
-                        <div class="portfolio-caption">
-                            <div class="portfolio-caption-heading">Macro</div>
-                            <div class="portfolio-caption-subheading text-muted">Macrocystis piryfera</div>
-                        </div>
-                    </div>
+                <div>
+
+                    <h3 data-i18n="COMMITMENT">Compromiso</h3>
+                    <p data-i18n="COMMITMENT_DESC">Nuestro compromiso se fundamenta en garantizar un riguroso control de calidad de las materias primas, así como en proveer de manera constante y garantizada nuestros productos a nuestros clientes</p>
                 </div>
-                <div class="col-lg-3 col-sm-6 mb-4 mb-lg-0">
-                    <!-- Portfolio item 4-->
-                    <div class="portfolio-item">
-                        <a>
-                            <img class="img-fluid" src="img/galeria/Algas/alga04.jpeg" alt="..." />
-                        </a>
-                        <div class="portfolio-caption">
-                            <div class="portfolio-caption-heading">Cochayuyo</div>
-                            <div class="portfolio-caption-subheading text-muted">Durvillaea antárctica</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-sm-6 mb-4 mb-sm-0">
-                    <!-- Portfolio item 5-->
-                    <div class="portfolio-item">
-                        <a>
-                            <img class="img-fluid" src="img/galeria/Algas/alga05.jpg" alt="..." />
-                        </a>
-                        <div class="portfolio-caption">
-                            <div class="portfolio-caption-heading">Pelillo</div>
-                            <div class="portfolio-caption-subheading text-muted">Gracilaria chilensis</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-sm-6">
-                    <!-- Portfolio item 6-->
-                    <div class="portfolio-item">
-                        <a>
-                            <img class="img-fluid" src="img/galeria/Algas/alga06.jpg" alt="..." />
-                        </a>
-                        <div class="portfolio-caption">
-                            <div class="portfolio-caption-heading">Chasca</div>
-                            <div class="portfolio-caption-subheading text-muted">Gelidium spp</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-sm-6">
-                    <!-- Portfolio item 6-->
-                    <div class="portfolio-item">
-                        <a>
-                            <img class="img-fluid" src="img/galeria/Algas/alga07.jpeg" alt="..." />
-                        </a>
-                        <div class="portfolio-caption">
-                            <div class="portfolio-caption-heading">Chicorea de mar</div>
-                            <div class="portfolio-caption-subheading text-muted">Chondracanthus chamissoi</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-sm-6">
-                    <!-- Portfolio item 6-->
-                    <div class="portfolio-item">
-                        <a>
-                            <img class="img-fluid" src="img/galeria/Algas/alga08.jpeg" alt="..." />
-                        </a>
-                        <div class="portfolio-caption">
-                            <div class="portfolio-caption-heading">Chondrus</div>
-                            <div class="portfolio-caption-subheading text-muted">Chondrus crispus</div>
-                        </div>
-                    </div>
+                <div>
+
+                    <h3 data-i18n="RESPONSABILITY">Responsabilidad</h3>
+                    <p data-i18n="RESPONSABILITY_DESC" >Algas del Norte es una empresa comprometida con la sostenibilidad ambiental, cumpliendo rigurosamente con las normativas nacionales vigentes. Esto nos llena de satisfacción por nuestra responsabilidad hacia los ecosistemas marinos.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="page-section bg-light" id="team">
+        <section id="gallery">
         <div class="container">
-            <div class="text-center">
-                <h2 class="section-heading text-uppercase" translate-key="OUR_TEAM">Nuestro equipo</h2>
-                <h3 class="section-subheading text-muted"></h3>
-            </div>
-            
-            <div class="row">
-                <div class="col-lg-6">
-                    <div class="team-member">
-                        <img class="mx-auto rounded-circle" src="img/galeria/editedPic/gerardo.jpeg" alt="..." />
-                        <h4>Gerardo Morales</h4>
-                        <p class="text-muted" style="margin-bottom:0px"> <i class="fa fa-user-circle-o text-muted"></i>  CEO.</p>
-                        <p class="text-muted" style="margin-bottom:0px"> <i class="fa fa-envelope text-muted"></i>  gerardo.morales@algasdelnorte.cl</p>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <div class="team-member">
-                        <img class="mx-auto rounded-circle" src="img/galeria/editedPic/jessica.jpeg" alt="..." />
-                        <h4>Jessica Navarrete</h4>
-                        <p class="text-muted" style="margin-bottom:0px"> <i class="fa fa-user-circle-o text-muted"></i>  CSO.</p>
-                        <p class="text-muted" style="margin-bottom:0px"> <i class="fa fa-envelope text-muted"></i>  jessica.navarretes@algasdelnorte.cl</p>
-                        
-                    </div>
-                </div>
-            </div>
-            <!-- <div class="row">
-                    <div class="col-lg-8 mx-auto text-center"><p class="large text-muted">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut eaque, laboriosam veritatis, quos non quis ad perspiciatis, totam corporis ea, alias ut unde.</p></div>
-                </div> -->
-        </div>
-    </section>
-    <!-- SLIDER -->
-
-    <section class="page-section bg-light" id="gallery">
-        <div class="container">
-            <div class="text-center">
-                <h2 class="section-heading text-uppercase" translate-key="GALLERY">Galería</h2>
-                <h3 class="section-subheading text-muted"></h3>
+            <div>
+                <h2 id="gallery-title" data-i18n="GALLERY">Galería</h2>
             </div>
         </div>
-        <div class="carousel"
-            data-flickity='{ "imagesLoaded": true, "percentPosition": false, "autoPlay": true, "initialIndex": 4, "adaptiveHeight": true}'>
-            <img src="img/galeria/editedPic/gallery01.jpeg" alt="" />
-            <img src="img/galeria/editedPic/gallery02.jpeg" alt="" />
-            <img src="img/galeria/editedPic/gallery03.jpeg" alt="" />
-            <img src="img/galeria/editedPic/gallery04.jpeg" alt="" />
-            <img src="img/galeria/editedPic/gallery05.jpeg" alt="" />
-            <img src="img/galeria/editedPic/gallery07.jpeg" alt="" />
-            <img src="img/galeria/editedPic/gallery08 2.jpeg" alt="" />
-            <!-- <img src="img/galeria/editedPic/gallery012.jpeg" alt="" />
-            <img src="img/galeria/editedPic/gallery013.jpeg" alt="" /> -->
+        <div class="gallery-frame">
+            <div class="gallery-track" id="gallery-track" tabindex="0" role="region" aria-labelledby="gallery-title">
+                <img loading="lazy" decoding="async" src="media/gallery01.jpg" alt="Recolección de algas en la playa">
+                <img loading="lazy" decoding="async" src="media/gallery02.jpg" alt="Algas extendidas en una cancha de secado">
+                <img loading="lazy" decoding="async" src="media/gallery03.jpg" alt="Camión con sacos de algas">
+                <img loading="lazy" decoding="async" src="media/gallery04.jpg" alt="Detalle de las algas picadas">
+                <img loading="lazy" decoding="async" src="media/gallery05.jpg" alt="Carga de algas junto al mar">
+                <img loading="lazy" decoding="async" src="media/gallery07.jpg" alt="Camiones cargados al atardecer">
+                <img loading="lazy" decoding="async" src="media/gallery08.jpg" alt="Recolección en la orilla">
+            </div>
+            <div class="gallery-controls" hidden>
+                <button type="button" aria-controls="gallery-track" data-step="-1" data-i18n="PREV">Anterior</button>
+                <output aria-live="polite">1 / 7</output>
+                <button type="button" aria-controls="gallery-track" data-step="1" data-i18n="NEXT">Siguiente</button>
+            </div>
         </div>
     </section>
 
- <!-- About-->
- <section class="page-section" id="about">
+        <section id="about">
     <div class="container">
-        <div class="text-center">
-            <h2 class="section-heading text-uppercase-contrast" translate-key="ABOUT">Acerca</h2>
-            <h3 class="section-subheading text-muted"></h3>
+        <div>
+            <h2 data-i18n="OUR_STORY">Nuestra historia</h2>
         </div>
         <ul class="timeline">
             <li>
-                <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/about/1.jpg"
-                        alt="..." /></div>
-                <div class="timeline-panel">
-                    <div class="timeline-heading">
-                        <h4 class="subheading" translate-key="HEAD_BEGIN" >Nuestros comienzos</h4>
+                <div class="timeline-image"><img loading="lazy" src="media/about-1.jpg"
+                        alt="" /></div>
+                <div>
+                    <div>
+                        <h3 data-i18n="HEAD_BEGIN" >Nuestros comienzos</h3>
                     </div>
-                    <div class="timeline-body" >
-                        <p class="text-muted" translate-key="BEGIN">Datan de hace más de 30 años, comenzando como empresa familiar y hoy en 
+                    <div >
+                        <p data-i18n="BEGIN">Datan de hace más de 30 años, comenzando como empresa familiar y hoy en 
                             día destaca de manera independiente.</p>
                     </div>
                 </div>
             </li>
-            <li class="timeline-inverted">
-                <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/about/2.jpg"
-                        alt="..." /></div>
-                <div class="timeline-panel">
-                    <div class="timeline-heading">
-                        <h4 class="subheading" translate-key="HEAD_PLANT">Nuestra planta</h4>
+            <li>
+                <div class="timeline-image"><img loading="lazy" src="media/about-2.jpg"
+                        alt="" /></div>
+                <div>
+                    <div>
+                        <h3 data-i18n="HEAD_PLANT">Nuestra planta</h3>
                     </div>
-                    <div class="timeline-body">
-                        <p class="text-muted" translate-key="PLANT">Se encuentra en La Serena, ubicación con excelente condición
+                    <div>
+                        <p data-i18n="PLANT">Se encuentra en La Serena, ubicación con excelente condición
                             climática, ideal para canchas de secado natural, lo que permite obtener un resultado
                             óptimo para el secado algas frescas.
                             Dispone de varias líneas de picado en seco y enfarde, todo esto para obtener una granulometría y
@@ -309,26 +184,26 @@
                 </div>
             </li>
             <li>
-                <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/about/3.jpg"
-                        alt="..." /></div>
-                <div class="timeline-panel">
-                    <div class="timeline-heading">
-                        <h4 class="subheading" translate-key="HEAD_TEAM2">Nuestro equipo</h4>
+                <div class="timeline-image"><img loading="lazy" src="media/about-3.jpg"
+                        alt="" /></div>
+                <div>
+                    <div>
+                        <h3 data-i18n="HEAD_TEAM2">Nuestro equipo</h3>
                     </div>
-                    <div class="timeline-body" >
-                        <p class="text-muted" translate-key="TEAM2">Consiste en un equipo de 30 personas, compuesto por empleados permanentes y colaboradores externos, distribuidos en las regiones norte y sur de Chile. Este equipo nos suministra algas a través de nuestro sistema logístico de vehículos, lo que garantiza la entrega puntual y eficiente de nuestros productos.</p>
+                    <div >
+                        <p data-i18n="TEAM2">Consiste en un equipo de 30 personas, compuesto por empleados permanentes y colaboradores externos, distribuidos en las regiones norte y sur de Chile. Este equipo nos suministra algas a través de nuestro sistema logístico de vehículos, lo que garantiza la entrega puntual y eficiente de nuestros productos.</p>
                     </div>
                 </div>
             </li>
-            <li class="timeline-inverted">
-                <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/about/4.jpg"
-                        alt="..." /></div>
-                <div class="timeline-panel">
-                    <div class="timeline-heading">
-                        <h4 class="subheading" translate-key="HEAD_PROCES">Nuestros procesos</h4>
+            <li>
+                <div class="timeline-image"><img loading="lazy" src="media/about-4.jpg"
+                        alt="" /></div>
+                <div>
+                    <div>
+                        <h3 data-i18n="HEAD_PROCES">Nuestros procesos</h3>
                     </div>
-                    <div class="timeline-body">
-                        <p class="text-muted" translate-key="PROCES">El proceso comienza con la recolección de algas en ubicaciones clave y estratégicas,
+                    <div>
+                        <p data-i18n="PROCES">El proceso comienza con la recolección de algas en ubicaciones clave y estratégicas,
                              luego se transportan a nuestra planta donde son seleccionadas minuciosamente antes de ser enviadas a la línea de procesamiento
                               correspondiente, que incluye las etapas de secado, limpieza, picado, enfardado y empaque.
                         </p>
@@ -336,380 +211,52 @@
                 </div>
             </li>
             <li>
-                <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/about/3.jpg"
-                        alt="..." /></div>
-                <div class="timeline-panel">
-                    <div class="timeline-heading">
-                        <h4 class="subheading" translate-key="HEAD_PRODUCT">Nuestros productos</h4>
+                <div class="timeline-image"><img loading="lazy" src="media/about-3.jpg"
+                        alt="" /></div>
+                <div>
+                    <div>
+                        <h3 data-i18n="HEAD_PRODUCT">Nuestros productos</h3>
                     </div>
-                    <div class="timeline-body">
-                        <p class="text-muted" translate-key="PRODUCT2">Gracias a nuestra estrecha colaboración con nuestros asociados, tenemos acceso a recursos de prácticamente toda la costa de nuestro país. Nuestros productos son seleccionados y envasados de acuerdo a los requisitos específicos.</p>
+                    <div>
+                        <p data-i18n="PRODUCT2">Gracias a nuestra estrecha colaboración con nuestros asociados, tenemos acceso a recursos de prácticamente toda la costa de nuestro país. Nuestros productos son seleccionados y envasados de acuerdo a los requisitos específicos.</p>
                     </div>
                 </div>
             </li>
         </ul>
     </div>
 </section>
-<!-- Team-->
 
-    <!-- Contact-->
-    <section class="page-section" id="contact">
+        <section id="team">
         <div class="container">
-            <div class="container mx-auto">
-                <div class="max-w-xl mx-auto my-10 bg-white p-5 rounded-md shadow-sm">
-                    <div class="text-center">
-                        <h1 class="my-3 text-3xl font-semibold text-gray-700 dark:text-gray-200" translate-key="CONTACT_US">
-                            Contacto
-                        </h1>
-                        <p class="text-gray-400 dark:text-gray-400" translate-key="CONTACT_US_2">
-                            Llene el formulario para ponerse en contacto con nosotros.
-                        </p>
+            <div>
+                <h2 data-i18n="OUR_TEAM">Nuestro equipo</h2>
+            </div>
+
+            <div class="row">
+                <div>
+                    <div class="team-member">
+                        <img loading="lazy" src="media/gerardo.jpg" alt="" />
+                        <h3>Gerardo Morales</h3>
+                        <p>   CEO.</p>
+                        <p>   gerardo.morales@algasdelnorte.cl</p>
                     </div>
-                    <div class="m-7">
-                        <form action="https://api.web3forms.com/submit" method="POST" id="form" class="needs-validation"
-                            novalidate>
-                            <input type="hidden" name="access_key" value="f2c684d0-c5b2-40f2-8c18-d667cbbb4471" />
-                            <input type="hidden" name="subject" value="Mensaje de contacto de algasdelnorte.cl" />
-                            <input type="checkbox" name="botcheck" id="" style="display: none;" />
+                </div>
+                <div>
+                    <div class="team-member">
+                        <img loading="lazy" src="media/jessica.jpg" alt="" />
+                        <h3>Jessica Navarrete</h3>
+                        <p>   CSO.</p>
+                        <p>   jessica.navarretes@algasdelnorte.cl</p>
 
-                            <div class="flex mb-6 space-x-4">
-                                <div class="w-full md:w-1/2">
-                                    <label for="fname" class="block mb-2 text-sm text-gray-600 dark:text-gray-400" translate-key="CONTACT_NAME">
-                                        Nombre</label>
-                                    <input type="text" name="name" id="first_name" placeholder="Ingrese su nombre" required
-                                        class="w-full px-3 py-2 placeholder-gray-300 border-2 border-gray-200 rounded-md focus:outline-none focus:ring focus:ring-indigo-100 focus:border-indigo-300" />
-                                    <div class="empty-feedback invalid-feedback text-red-400 text-sm mt-1" translate-key="REQUIRED">
-                                        Este campo es obligatorio.
-                                    </div>
-                                </div>
-                                <div class="w-full md:w-1/2">
-                                    <label for="lname" class="block mb-2 text-sm text-gray-600 dark:text-gray-400" translate-key="CONTACT_LNAME">Apellido</label>
-                                    <input type="text" name="last_name" id="lname" placeholder="Ingrese su apellido" required
-                                        class="w-full px-3 py-2 placeholder-gray-300 border-2 border-gray-200 rounded-md focus:outline-none focus:ring focus:ring-indigo-100 focus:border-indigo-300" />
-                                    <div class="empty-feedback invalid-feedback text-red-400 text-sm mt-1" translate-key="REQUIRED">
-                                        Este campo es obligatorio.
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="flex mb-6 space-x-4">
-                                <div class="w-full md:w-1/2">
-                                    <label for="email" class="block mb-2 text-sm text-gray-600 dark:text-gray-400" translate-key="CONTACT_EMAIL">Correo
-                                    </label>
-                                    <input type="email" name="email" id="email" placeholder="Ingrese su correo" required
-                                        class="w-full px-3 py-2 placeholder-gray-300 border-2 border-gray-200 rounded-md focus:outline-none focus:ring focus:ring-indigo-100 focus:border-indigo-300" />
-                                    <div class="empty-feedback text-red-400 text-sm mt-1" translate-key="REQUIRED">
-                                        Este campo es obligatorio.
-                                    </div>
-                                </div>
-
-                                <div class="w-full md:w-1/2">
-                                    <label for="phone" class="block text-sm mb-2 text-gray-600 dark:text-gray-400" translate-key="CONTACT_PHONE">Phone
-                                        Number</label>
-                                    <input type="text" name="phone" id="phone" placeholder="Ingrese su teléfono" 
-                                        class="w-full px-3 py-2 placeholder-gray-300 border-2 border-gray-200 rounded-md focus:outline-none focus:ring focus:ring-indigo-100 focus:border-indigo-300" />
-
-                                    <div class="empty-feedback invalid-feedback text-red-400 text-sm mt-1" translate-key="REQUIRED">
-                                        Este campo es obligatorio.
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="mb-6">
-                                <label for="message" class="block mb-2 text-sm text-gray-600 dark:text-gray-400" translate-key="CONTACT_MSG">Mensaje
-                                </label>
-
-                                <textarea rows="5" name="message" id="message" placeholder="Ingrese su mensaje"
-                                    class="w-full px-3 py-2 placeholder-gray-300 border-2 border-gray-200 rounded-md focus:outline-none focus:ring focus:ring-indigo-100 focus:border-indigo-300"
-                                    required></textarea>
-                                <div class="empty-feedback invalid-feedback text-red-400 text-sm mt-1" translate-key="REQUIRED">
-                                    Este campo es obligatorio.
-                                </div>
-                            </div>
-
-                            <div class="mb-6 col d-flex justify-content-center align-items-center">
-                                <button type="submit"
-                                    class="btn btn-primary btn-xl text-uppercase" translate-key="SEND_CONTACT">
-                                    Send Message
-                                </button>
-                            </div>
-                            <p class="text-base text-center text-gray-400" id="result"></p>
-                        </form>
                     </div>
                 </div>
             </div>
 
         </div>
     </section>
-    <!-- Footer-->
-    <footer class="footer py-4">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-4 text-lg-start">Copyright &copy; Algas del norte</div>
-                <!-- <div class="col-lg-4 my-3 my-lg-0">
-                    <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Twitter"><i
-                            class="fab fa-twitter"></i></a>
-                    <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Facebook"><i
-                            class="fab fa-facebook-f"></i></a>
-                    <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="LinkedIn"><i
-                            class="fab fa-linkedin-in"></i></a>
-                </div>
-                <div class="col-lg-4 text-lg-end">
-                    <a class="link-dark text-decoration-none me-3" href="#!">Privacy Policy</a>
-                    <a class="link-dark text-decoration-none" href="#!">Terms of Use</a>
-                </div> -->
-            </div>
-        </div>
+    </main>
+    <footer>
+        <div class="container"><span>© Algas del Norte SpA</span><a href="#page-top"><span data-i18n="BACK_TOP">Volver arriba</span> ↑</a></div>
     </footer>
-    <!-- Portfolio Modals-->
-    <!-- Portfolio item 1 modal popup-->
-    <div class="portfolio-modal modal fade" id="portfolioModal1" tabindex="-1" role="dialog" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg"
-                        alt="Close modal" /></div>
-                <div class="container">
-                    <div class="row justify-content-center">
-                        <div class="col-lg-8">
-                            <div class="modal-body">
-                                <!-- Project details-->
-                                <h2 class="text-uppercase-contrast">Project Name</h2>
-                                <p class="item-intro text-muted">Lorem ipsum dolor sit amet consectetur.</p>
-                                <img class="img-fluid d-block mx-auto" src="img/galeria/Algas/alga01.jpg" alt="..." />
-                                <p>Use this area to describe your project. Lorem ipsum dolor sit amet, consectetur
-                                    adipisicing elit. Est blanditiis dolorem culpa incidunt minus dignissimos deserunt
-                                    repellat aperiam quasi sunt officia expedita beatae cupiditate, maiores repudiandae,
-                                    nostrum, reiciendis facere nemo!</p>
-                                <ul class="list-inline">
-                                    <li>
-                                        <strong>Client:</strong>
-                                        Threads
-                                    </li>
-                                    <li>
-                                        <strong>Category:</strong>
-                                        Illustration
-                                    </li>
-                                </ul>
-                                <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal"
-                                    type="button">
-                                    <i class="fas fa-xmark me-1"></i>
-                                    Close Project
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Portfolio item 2 modal popup-->
-    <div class="portfolio-modal modal fade" id="portfolioModal2" tabindex="-1" role="dialog" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg"
-                        alt="Close modal" /></div>
-                <div class="container">
-                    <div class="row justify-content-center">
-                        <div class="col-lg-8">
-                            <div class="modal-body">
-                                <!-- Project details-->
-                                <h2 class="text-uppercase-contrast">Project Name</h2>
-                                <p class="item-intro text-muted">Lorem ipsum dolor sit amet consectetur.</p>
-                                <img class="img-fluid d-block mx-auto" src="img/galeria/Algas/alga02.jpeg" alt="..." />
-                                <p>Use this area to describe your project. Lorem ipsum dolor sit amet, consectetur
-                                    adipisicing elit. Est blanditiis dolorem culpa incidunt minus dignissimos deserunt
-                                    repellat aperiam quasi sunt officia expedita beatae cupiditate, maiores repudiandae,
-                                    nostrum, reiciendis facere nemo!</p>
-                                <ul class="list-inline">
-                                    <li>
-                                        <strong>Client:</strong>
-                                        Explore
-                                    </li>
-                                    <li>
-                                        <strong>Category:</strong>
-                                        Graphic Design
-                                    </li>
-                                </ul>
-                                <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal"
-                                    type="button">
-                                    <i class="fas fa-xmark me-1"></i>
-                                    Close Project
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Portfolio item 3 modal popup-->
-    <div class="portfolio-modal modal fade" id="portfolioModal3" tabindex="-1" role="dialog" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg"
-                        alt="Close modal" /></div>
-                <div class="container">
-                    <div class="row justify-content-center">
-                        <div class="col-lg-8">
-                            <div class="modal-body">
-                                <!-- Project details-->
-                                <h2 class="text-uppercase-contrast">Project Name</h2>
-                                <p class="item-intro text-muted">Lorem ipsum dolor sit amet consectetur.</p>
-                                <img class="img-fluid d-block mx-auto" src="img/galeria/Algas/alga03.jpeg" alt="..." />
-                                <p>Use this area to describe your project. Lorem ipsum dolor sit amet, consectetur
-                                    adipisicing elit. Est blanditiis dolorem culpa incidunt minus dignissimos deserunt
-                                    repellat aperiam quasi sunt officia expedita beatae cupiditate, maiores repudiandae,
-                                    nostrum, reiciendis facere nemo!</p>
-                                <ul class="list-inline">
-                                    <li>
-                                        <strong>Client:</strong>
-                                        Finish
-                                    </li>
-                                    <li>
-                                        <strong>Category:</strong>
-                                        Identity
-                                    </li>
-                                </ul>
-                                <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal"
-                                    type="button">
-                                    <i class="fas fa-xmark me-1"></i>
-                                    Close Project
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Portfolio item 4 modal popup-->
-    <div class="portfolio-modal modal fade" id="portfolioModal4" tabindex="-1" role="dialog" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg"
-                        alt="Close modal" /></div>
-                <div class="container">
-                    <div class="row justify-content-center">
-                        <div class="col-lg-8">
-                            <div class="modal-body">
-                                <!-- Project details-->
-                                <h2 class="text-uppercase-contrast">Project Name</h2>
-                                <p class="item-intro text-muted">Lorem ipsum dolor sit amet consectetur.</p>
-                                <img class="img-fluid d-block mx-auto" src="img/galeria/Algas/alga04.jpeg" alt="..." />
-                                <p>Use this area to describe your project. Lorem ipsum dolor sit amet, consectetur
-                                    adipisicing elit. Est blanditiis dolorem culpa incidunt minus dignissimos deserunt
-                                    repellat aperiam quasi sunt officia expedita beatae cupiditate, maiores repudiandae,
-                                    nostrum, reiciendis facere nemo!</p>
-                                <ul class="list-inline">
-                                    <li>
-                                        <strong>Client:</strong>
-                                        Lines
-                                    </li>
-                                    <li>
-                                        <strong>Category:</strong>
-                                        Branding
-                                    </li>
-                                </ul>
-                                <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal"
-                                    type="button">
-                                    <i class="fas fa-xmark me-1"></i>
-                                    Close Project
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Portfolio item 5 modal popup-->
-    <div class="portfolio-modal modal fade" id="portfolioModal5" tabindex="-1" role="dialog" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg"
-                        alt="Close modal" /></div>
-                <div class="container">
-                    <div class="row justify-content-center">
-                        <div class="col-lg-8">
-                            <div class="modal-body">
-                                <!-- Project details-->
-                                <h2 class="text-uppercase-contrast">Project Name</h2>
-                                <p class="item-intro text-muted">Lorem ipsum dolor sit amet consectetur.</p>
-                                <img class="img-fluid d-block mx-auto" src="assets/img/portfolio/5.jpg" alt="..." />
-                                <p>Use this area to describe your project. Lorem ipsum dolor sit amet, consectetur
-                                    adipisicing elit. Est blanditiis dolorem culpa incidunt minus dignissimos deserunt
-                                    repellat aperiam quasi sunt officia expedita beatae cupiditate, maiores repudiandae,
-                                    nostrum, reiciendis facere nemo!</p>
-                                <ul class="list-inline">
-                                    <li>
-                                        <strong>Client:</strong>
-                                        Southwest
-                                    </li>
-                                    <li>
-                                        <strong>Category:</strong>
-                                        Website Design
-                                    </li>
-                                </ul>
-                                <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal"
-                                    type="button">
-                                    <i class="fas fa-xmark me-1"></i>
-                                    Close Project
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Portfolio item 6 modal popup-->
-    <div class="portfolio-modal modal fade" id="portfolioModal6" tabindex="-1" role="dialog" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg"
-                        alt="Close modal" /></div>
-                <div class="container">
-                    <div class="row justify-content-center">
-                        <div class="col-lg-8">
-                            <div class="modal-body">
-                                <!-- Project details-->
-                                <h2 class="text-uppercase-contrast">Project Name</h2>
-                                <p class="item-intro text-muted">Lorem ipsum dolor sit amet consectetur.</p>
-                                <img class="img-fluid d-block mx-auto" src="assets/img/portfolio/6.jpg" alt="..." />
-                                <p>Use this area to describe your project. Lorem ipsum dolor sit amet, consectetur
-                                    adipisicing elit. Est blanditiis dolorem culpa incidunt minus dignissimos deserunt
-                                    repellat aperiam quasi sunt officia expedita beatae cupiditate, maiores repudiandae,
-                                    nostrum, reiciendis facere nemo!</p>
-                                <ul class="list-inline">
-                                    <li>
-                                        <strong>Client:</strong>
-                                        Window
-                                    </li>
-                                    <li>
-                                        <strong>Category:</strong>
-                                        Photography
-                                    </li>
-                                </ul>
-                                <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal"
-                                    type="button">
-                                    <i class="fas fa-xmark me-1"></i>
-                                    Close Project
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Bootstrap core JS-->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-
-    <!-- JS-->
-    <script src="js/flickity.js"></script>
-    <script src="js/scripts.js"></script>
-    <script src="js/translate.js"></script>
 </body>
-
 </html>

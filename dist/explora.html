@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#051e31">
+    <meta name="description" content="Conoce las ocho algas de nuestro catálogo y su procesamiento en La Serena, Chile.">
+    <title>Algas del Norte · Catálogo del Pacífico</title>
+    <link rel="icon" href="assets/favicon.ico">
+    <link rel="preload" href="assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/explora.css">
+    <script src="js/explora.js" defer></script>
+</head>
+<body>
+    <header class="cover" id="inicio">
+        <div class="scenes" aria-hidden="true">
+            <img class="current" src="media/bosque-pacifico.jpg" fetchpriority="high" alt="">
+            <img src="media/orilla.jpg" fetchpriority="low" alt="">
+            <img src="media/portada.jpg" fetchpriority="low" alt="">
+        </div>
+        <nav class="wrap topbar">
+            <a class="brand" href="#inicio">
+                <img src="assets/img/logo-algas-transparent.svg" width="50" height="49" alt="">
+                <span>Algas del Norte</span>
+            </a>
+            <div class="nav-links" id="sections">
+                <a href="#inicio" aria-current="location" data-en="Home">Inicio</a>
+                <a href="#catalogo" data-en="Catalog">Catálogo</a>
+                <a href="#proceso" data-en="Process">Proceso</a>
+                <a href="#nosotros" data-en="About us">Nosotros</a>
+                <a href="#contacto" class="mobile-contact" data-en="Contact">Contacto</a>
+            </div>
+            <div class="tools">
+                <div class="languages">
+                    <button type="button" lang="es" aria-label="Español" aria-pressed="true">ES</button>
+                    <span aria-hidden="true">/</span>
+                    <button type="button" lang="en" aria-label="English" aria-pressed="false">EN</button>
+                </div>
+                <a href="#contacto" class="contact-link"><span data-en="Contact">Contacto</span><i class="arrow northeast"></i></a>
+                <button class="menu" type="button" aria-expanded="false" aria-controls="sections">
+                    <span class="sr-only" data-en="Menu">Menú</span>
+                </button>
+            </div>
+        </nav>
+
+        <div class="wrap introduction" aria-live="polite" aria-atomic="true">
+            <div class="slide">
+                <p class="eyebrow"><i class="pin"></i>La Serena, Chile</p>
+                <h1><span data-en="Pacific">Algas del</span> <span data-en="seaweed">Pacífico</span><b>.</b></h1>
+                <p class="lead" data-en="For over 30 years, we’ve been sourcing and processing brown and red seaweed from the Chilean coast.">Llevamos más de 30 años seleccionando y procesando algas pardas y rojas de la costa chilena.</p>
+                <a class="primary" href="#catalogo"><span data-en="Explore catalog">Explorar catálogo</span><i class="arrow down"></i></a>
+            </div>
+            <div class="slide" hidden>
+                <p class="eyebrow"><i class="pin"></i>Coquimbo, Chile</p>
+                <h2><span data-en="Along the">Desde la</span> <span data-en="coast">orilla</span><b>.</b></h2>
+                <p class="lead" data-en="Our team works with local partners along the Chilean coast to select seaweed for our plant in La Serena.">Junto a nuestros colaboradores de la costa chilena, seleccionamos las algas que llegan a nuestra planta en La Serena.</p>
+                <a class="primary" href="#proceso"><span data-en="See our process">Conocer el proceso</span><i class="arrow down"></i></a>
+            </div>
+            <div class="slide" hidden>
+                <p class="eyebrow"><i class="pin"></i>La Serena, Chile</p>
+                <h2><span data-en="Our">Nuestra</span> <span data-en="story">historia</span><b>.</b></h2>
+                <p class="lead" data-en="Algas del Norte began as a family business. Today our team works across northern and southern Chile.">Algas del Norte nació como una empresa familiar. Hoy nuestro equipo trabaja en el norte y en el sur de Chile.</p>
+                <a class="primary" href="#nosotros"><span data-en="Meet the team">Conocer al equipo</span><i class="arrow down"></i></a>
+            </div>
+        </div>
+        <div class="wrap cover-controls">
+            <div class="pager">
+                <button class="circle" type="button" data-step="-1"><i class="arrow left"></i><span class="sr-only" data-en="Previous slide">Anterior</span></button>
+                <button class="circle" type="button" data-step="1"><i class="arrow"></i><span class="sr-only" data-en="Next slide">Siguiente</span></button>
+                <span class="counter"><span id="position">01</span><span class="progress"></span>03</span>
+            </div>
+            <div class="thumbnails">
+                <button type="button" aria-pressed="true"><img src="media/bosque-pacifico.jpg" alt=""><span class="sr-only" data-en="Pacific seaweed">Algas del Pacífico</span></button>
+                <button type="button" aria-pressed="false"><img src="media/orilla.jpg" alt=""><span class="sr-only" data-en="Along the coast">Desde la orilla</span></button>
+                <button type="button" aria-pressed="false"><img src="media/portada.jpg" alt=""><span class="sr-only" data-en="Our story">Nuestra historia</span></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="catalogo" class="wrap block">
+            <div class="section-top">
+                <h2 data-en="Our seaweeds">Nuestras algas</h2>
+                <div class="filters">
+                    <button type="button" data-filter="all" aria-pressed="true" data-en="All">Todas</button>
+                    <button type="button" data-filter="brown" aria-pressed="false" data-en="Brown">Pardas</button>
+                    <button type="button" data-filter="red" aria-pressed="false" data-en="Red">Rojas</button>
+                </div>
+            </div>
+            <div class="catalog">
+                <article data-kind="brown">
+                    <button type="button" aria-haspopup="dialog">
+                        <img src="media/alga01.jpg" alt="" loading="lazy">
+                        <span class="card-title">Huiro negro</span>
+                        <i>Lessonia nigrescens</i>
+                        <span class="expand" aria-hidden="true"></span>
+                    </button>
+                    <p hidden data-en="Long, dark blades of huiro negro glisten with seawater in this photograph.">En la foto se distinguen las láminas largas y oscuras del huiro negro, aún brillantes por el agua.</p>
+                </article>
+                <article data-kind="brown">
+                    <button type="button" aria-haspopup="dialog">
+                        <img src="media/alga02.jpg" alt="" loading="lazy">
+                        <span class="card-title">Huiro palo</span>
+                        <i>Lessonia trabeculata</i>
+                        <span class="expand" aria-hidden="true"></span>
+                    </button>
+                    <p hidden data-en="Thick, branching stems anchor this kelp to the rocky seabed.">Sus tallos gruesos y ramificados se sujetan a las rocas del fondo marino.</p>
+                </article>
+                <article data-kind="brown">
+                    <button type="button" aria-haspopup="dialog">
+                        <img src="media/alga03.jpg" alt="" loading="lazy">
+                        <span class="card-title">Macro</span>
+                        <i>Macrocystis pyrifera</i>
+                        <span class="expand" aria-hidden="true"></span>
+                    </button>
+                    <p hidden data-en="Small floats at the base of the blades hold them near the surface.">Pequeños flotadores en la base de las láminas las mantienen cerca de la superficie.</p>
+                </article>
+                <article data-kind="brown">
+                    <button type="button" aria-haspopup="dialog">
+                        <img src="media/alga04.jpg" alt="" loading="lazy">
+                        <span class="card-title">Cochayuyo</span>
+                        <i>Durvillaea antarctica</i>
+                        <span class="expand" aria-hidden="true"></span>
+                    </button>
+                    <p hidden data-en="Broad, thick ribbons of cochayuyo cover rocks along wave-exposed shores.">El cochayuyo forma grandes mantos de cintas gruesas sobre las rocas expuestas al oleaje.</p>
+                </article>
+                <article data-kind="red">
+                    <button type="button" aria-haspopup="dialog">
+                        <img src="media/alga05.jpg" alt="" loading="lazy">
+                        <span class="card-title">Pelillo</span>
+                        <i>Gracilaria chilensis</i>
+                        <span class="expand" aria-hidden="true"></span>
+                    </button>
+                    <p hidden data-en="Long, fine branches form dark reddish tufts.">Sus ramas largas y delgadas forman mechones de color rojizo oscuro.</p>
+                </article>
+                <article data-kind="red">
+                    <button type="button" aria-haspopup="dialog">
+                        <img src="media/alga06.jpg" alt="" loading="lazy">
+                        <span class="card-title">Chasca</span>
+                        <i>Gelidium spp.</i>
+                        <span class="expand" aria-hidden="true"></span>
+                    </button>
+                    <p hidden data-en="In this specimen, short reddish branches grow close together on the rock.">En esta muestra, las ramas cortas y rojizas crecen muy juntas sobre la roca.</p>
+                </article>
+                <article data-kind="red">
+                    <button type="button" aria-haspopup="dialog">
+                        <img src="media/alga07.jpg" alt="" loading="lazy">
+                        <span class="card-title">Chicorea de mar</span>
+                        <i>Chondracanthus chamissoi</i>
+                        <span class="expand" aria-hidden="true"></span>
+                    </button>
+                    <p hidden data-en="Its reddish blades branch out into narrow, pointed tips.">Sus láminas rojizas se ramifican en bordes estrechos y puntiagudos.</p>
+                </article>
+                <article data-kind="red">
+                    <button type="button" aria-haspopup="dialog">
+                        <img src="media/alga08.jpg" alt="" loading="lazy">
+                        <span class="card-title">Chondrus</span>
+                        <i>Chondrus crispus</i>
+                        <span class="expand" aria-hidden="true"></span>
+                    </button>
+                    <p hidden data-en="Flat blades spread into fans in shades of red and violet.">Las láminas aplanadas se abren en abanicos de tonos rojizos y violetas.</p>
+                </article>
+            </div>
+        </section>
+        <section id="proceso" class="process block">
+            <div class="wrap process-layout">
+                <div>
+                    <h2 data-en="Our process">Nuestro proceso</h2>
+                    <details open name="step">
+                        <summary data-en="Harvesting and selection">Recolección y selección</summary>
+                        <p data-en="Our partners harvest seaweed along the Chilean coast. At our plant in La Serena, we check and sort each batch before processing.">Nuestros colaboradores recolectan algas en la costa chilena. En la planta de La Serena revisamos y seleccionamos cada lote antes de procesarlo.</p>
+                    </details>
+                    <details name="step">
+                        <summary data-en="Natural drying">Secado natural</summary>
+                        <p data-en="We spread the seaweed on outdoor drying grounds, taking advantage of La Serena’s dry climate. We then clean it before chopping.">Extendemos las algas en canchas al aire libre para aprovechar el clima seco de La Serena. Después las limpiamos y preparamos para el picado.</p>
+                    </details>
+                    <details name="step">
+                        <summary data-en="Chopping and packing">Picado y envasado</summary>
+                        <p data-en="We chop the dried seaweed to the particle size each customer requests, then bale or pack it for shipping.">Picamos las algas secas según la granulometría que solicita cada cliente. Luego las enfardamos o envasamos para el despacho.</p>
+                    </details>
+                </div>
+                <div class="process-photo">
+                    <img src="media/gallery08.jpg" loading="lazy" alt="Recolección junto a la orilla" data-alt="Harvesting on the shore">
+                    <img src="media/gallery02.jpg" loading="lazy" alt="Canchas de secado al aire libre" data-alt="Outdoor drying grounds" hidden>
+                    <img src="media/gallery03.jpg" loading="lazy" alt="Algas envasadas listas para el despacho" data-alt="Packed seaweed ready for shipping" hidden>
+                </div>
+            </div>
+        </section>
+        <section id="nosotros" class="wrap block story">
+            <h2 data-en="About us">Nosotros</h2>
+            <div>
+                <p data-en="Algas del Norte began as a family business in the Coquimbo Region more than 30 years ago.">Algas del Norte nació hace más de 30 años como una empresa familiar en la región de Coquimbo.</p>
+                <p data-en="Our team of 30 employees and partners works across northern and southern Chile. Our fleet brings the seaweed to La Serena, where we process it to each customer’s specifications.">Somos un equipo de 30 personas entre trabajadores y colaboradores del norte y sur de Chile. Nuestra flota transporta las algas a La Serena, donde las procesamos según los requisitos de cada cliente.</p>
+            </div>
+        </section>
+    </main>
+    <footer id="contacto">
+        <div class="wrap block">
+            <h2 data-en="Contact">Contacto</h2>
+            <div class="people">
+                <div><img src="media/gerardo.jpg" loading="lazy" alt=""><div><h3>Gerardo Morales <small>CEO</small></h3><p>gerardo.morales@algasdelnorte.cl</p></div></div>
+                <div><img src="media/jessica.jpg" loading="lazy" alt=""><div><h3>Jessica Navarrete <small>CSO</small></h3><p>jessica.navarretes@algasdelnorte.cl</p></div></div>
+            </div>
+            <div class="signoff">
+                <span>© Algas del Norte SpA</span>
+                <a href="index.html"><span data-en="Main site">Sitio principal</span><i class="arrow northeast"></i></a>
+                <a href="#inicio"><span data-en="Back to top">Volver arriba</span><i class="arrow up"></i></a>
+            </div>
+        </div>
+    </footer>
+    <dialog aria-labelledby="species-name">
+        <button type="button" class="close circle"><span class="sr-only" data-en="Close">Cerrar</span></button>
+        <img class="specimen" alt="">
+        <div class="details">
+            <p class="eyebrow" id="species-kind"></p>
+            <h2 id="species-name"></h2>
+            <i id="species-latin"></i>
+            <p id="species-copy"></p>
+            <div class="pager">
+                <button class="circle" type="button" data-step="-1"><i class="arrow left"></i><span class="sr-only" data-en="Previous seaweed">Alga anterior</span></button>
+                <button class="circle" type="button" data-step="1"><i class="arrow"></i><span class="sr-only" data-en="Next seaweed">Alga siguiente</span></button>
+                <output aria-live="polite"></output>
+            </div>
+        </div>
+    </dialog>
+</body>
+</html>
