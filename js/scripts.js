@@ -1,139 +1,67 @@
-/*!
-* Start Bootstrap - Agency v7.0.12 (https://startbootstrap.com/theme/agency)
-* Copyright 2013-2023 Start Bootstrap
-* Licensed under MIT (https://github.com/StartBootstrap/startbootstrap-agency/blob/master/LICENSE)
-*/
-//
-// Scripts
-// 
-
-window.addEventListener('DOMContentLoaded', event => {
-
-    // Navbar shrink function
-    var navbarShrink = function () {
-        const navbarCollapsible = document.body.querySelector('#mainNav');
-        if (!navbarCollapsible) {
-            return;
-        }
-        if (window.scrollY === 0) {
-            navbarCollapsible.classList.remove('navbar-shrink')
-        } else {
-            navbarCollapsible.classList.add('navbar-shrink')
-        }
-
-    };
-
-    // Shrink the navbar 
-    navbarShrink();
-
-    // Shrink the navbar when page is scrolled
-    document.addEventListener('scroll', navbarShrink);
-
-    //  Activate Bootstrap scrollspy on the main nav element
-    const mainNav = document.body.querySelector('#mainNav');
-    if (mainNav) {
-        new bootstrap.ScrollSpy(document.body, {
-            target: '#mainNav',
-            rootMargin: '0px 0px -40%',
-        });
-    };
-
-    // Collapse responsive navbar when toggler is visible
-    const navbarToggler = document.body.querySelector('.navbar-toggler');
-    const responsiveNavItems = [].slice.call(
-        document.querySelectorAll('#navbarResponsive .nav-link')
-    );
-    responsiveNavItems.map(function (responsiveNavItem) {
-        responsiveNavItem.addEventListener('click', () => {
-            if (window.getComputedStyle(navbarToggler).display !== 'none') {
-                navbarToggler.click();
-            }
-        });
-    });
-
-    /*
-        const slidesContainer = document.getElementById("slides-container");
-        const slide = document.querySelector(".slide");
-        const prevButton = document.getElementById("slide-arrow-prev");
-        const nextButton = document.getElementById("slide-arrow-next");
-        const sliderimg = document.querySelector(".slider-img");
-    
-        nextButton.addEventListener("click", () => {
-            const slideWidth = slide.clientWidth;
-    
-            slidesContainer.scrollLeft += slideWidth;
-        });
-    
-        prevButton.addEventListener("click", () => {
-            const slideWidth = slide.clientWidth;
-            slidesContainer.scrollLeft -= slideWidth;
-        });
-    */
-    // CONTACT FORM
-    const forms = document.querySelectorAll(".needs-validation");
-    const result = document.getElementById("result");
-    // Loop over them and prevent submission
-    Array.prototype.slice.call(forms).forEach(function (form) {
-        form.addEventListener(
-            "submit",
-            function (event) {
-                if (!form.checkValidity()) {
-                    event.preventDefault();
-                    event.stopPropagation();
-
-                    form.querySelectorAll(":invalid")[0].focus();
-                } else {
-                    /*
-                     * Form Submission using fetch()
-                     */
-
-                    const formData = new FormData(form);
-                    event.preventDefault();
-                    event.stopPropagation();
-                    const object = {};
-                    formData.forEach((value, key) => {
-                        object[key] = value;
-                    });
-                    const json = JSON.stringify(object);
-                    result.innerHTML = "Please wait...";
-
-                    fetch("https://api.web3forms.com/submit", {
-                        method: "POST",
-                        headers: {
-                            "Content-Type": "application/json",
-                            Accept: "application/json"
-                        },
-                        body: json
-                    })
-                        .then(async (response) => {
-                            let json = await response.json();
-                            if (response.status == 200) {
-                                result.innerHTML = json.message;
-                                result.classList.remove("text-gray-500");
-                                result.classList.add("text-green-500");
-                            } else {
-                                console.log(response);
-                                result.innerHTML = json.message;
-                                result.classList.remove("text-gray-500");
-                                result.classList.add("text-red-500");
-                            }
-                        })
-                        .catch((error) => {
-                            console.log(error);
-                            result.innerHTML = "Something went wrong!";
-                        })
-                        .then(function () {
-                            form.reset();
-                            form.classList.remove("was-validated");
-                            setTimeout(() => {
-                                result.style.display = "none";
-                            }, 5000);
-                        });
-                }
-                form.classList.add("was-validated");
-            },
-            false
-        );
-    });
-
+const menu = document.querySelector(".navbar-toggler");
+document.documentElement.classList.add("js");
+menu.addEventListener("click", () => {
+    menu.setAttribute("aria-expanded", String(menu.getAttribute("aria-expanded") !== "true"));
 });
+const links = [...document.querySelectorAll(".nav-link")];
+for (const link of links) {
+    link.addEventListener("click", () => menu.setAttribute("aria-expanded", "false"));
+}
+const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+        if (entry.isIntersecting) {
+            for (const link of links) link.classList.toggle("active", link.hash === "#" + entry.target.id);
+        }
+    }
+}, {rootMargin: "-12% 0px -65% 0px"});
+for (const link of links) observer.observe(document.querySelector(link.hash));
+
+const track = document.querySelector(".gallery-track");
+const photos = [...track.children];
+const controls = document.querySelector(".gallery-controls");
+const counter = controls.querySelector("output");
+const currentSlide = () => Math.round(track.scrollLeft / track.clientWidth);
+function goToSlide(index) {
+    const slide = (index + photos.length) % photos.length;
+    track.scrollTo({left: slide * track.clientWidth, behavior: "instant"});
+}
+controls.hidden = false;
+for (const button of controls.querySelectorAll("button")) {
+    button.addEventListener("click", () => goToSlide(currentSlide() + Number(button.dataset.step)));
+}
+track.addEventListener("scroll", () => {
+    counter.textContent = (currentSlide() + 1) + " / " + photos.length;
+}, {passive: true});
+track.addEventListener("keydown", event => {
+    const position = currentSlide();
+    const keys = {ArrowLeft: position - 1, ArrowRight: position + 1, Home: 0, End: photos.length - 1};
+    if (Object.hasOwn(keys, event.key)) {
+        event.preventDefault();
+        goToSlide(keys[event.key]);
+    }
+});
+
+const labels = [...document.querySelectorAll("[data-i18n]")];
+const spanishText = new Map(labels.map(label => [label, label.textContent]));
+const spanishDescriptions = photos.map(photo => photo.alt);
+const englishDescriptions = [
+    "Gathering seaweed on the beach", "Seaweed spread out on the drying grounds", "Truck carrying sacks of seaweed",
+    "Close-up of chopped seaweed", "Loading seaweed by the sea", "Loaded trucks at sunset",
+    "Gathering seaweed on the shoreline"
+];
+const languageButtons = [...document.querySelectorAll("[data-language]")];
+for (const button of languageButtons) {
+    button.addEventListener("click", () => {
+        const lang = button.dataset.language;
+        document.documentElement.lang = lang;
+        for (const label of labels) {
+            label.textContent = lang === "es" ? spanishText.get(label) : englishText[label.dataset.i18n];
+        }
+        photos.forEach((photo, index) => {
+            photo.alt = (lang === "es" ? spanishDescriptions : englishDescriptions)[index];
+        });
+        for (const choice of languageButtons) {
+            choice.setAttribute("aria-pressed", String(choice === button));
+        }
+    });
+}
